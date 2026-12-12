@@ -1,532 +1,228 @@
 <!DOCTYPE html>
 <html lang="en">
-   <head>
-      <!-- basic -->
-      <meta charset="utf-8">
-      <meta http-equiv="X-UA-Compatible" content="IE=edge">
-      <!-- mobile metas -->
-      <meta name="viewport" content="width=device-width, initial-scale=1">
-      <meta name="viewport" content="initial-scale=1, maximum-scale=1">
-      <!-- site metas -->
-      <meta name="keywords" content="">
-      <meta name="description" content="">
-      <meta name="author" content="">
-      <!-- title -->
-      <title>EarthWise</title>
-      <!-- fevicon -->
-      <link rel="icon" href="img/logo_.png?v=20261122" type="image/gif" />
-      <!-- bootstrap css -->
-      <link rel="stylesheet" href="css/bootstrap.min.css?v=20261122" />
-      <!-- owl stylesheets -->
-      <link rel="stylesheet" href="css/owl.carousel.min.css?v=20261122" />
-      <link rel="stylesheet" href="css/owl.theme.default.css?v=20261122" />
-      <!-- slick slider style -->
-      <link rel="stylesheet" href="css/slick-theme.css?v=20261122" />
-      <link rel="stylesheet" href="css/slick.css?v=20261122" />
-      <!-- site css -->
-      <link rel="stylesheet" href="css/style.css?v=20261122" />
-      <!-- responsive css -->
-      <link rel="stylesheet" href="css/responsive.css?v=20261122" />
-      <!-- font awesome link -->
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
-      <!---<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"><-->
-      <!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
-      <![endif]-->
-   </head>
-   <body class="home_page">
-      <!-- header -->
-      <header>
-         <div class="container">
-            <div class="row">
-               <div class="col-md-12 col-lg-3">
-                  <div class="logo">
-                     <a href="index.html"><img src="img/logo_.png?v=20261122"></a>
-                  </div>
-               </div>
-               <div class="col-md-12 col-lg-9">
-                  <nav>
-                     <div class="hamburger">
-                        <div class="line1"></div>
-                        <div class="line2"></div>
-                        <div class="line3"></div>
-                     </div>
-                     <ul class="nav-links">
-                        <li><a href="index.html">HOME</a></li>
-                         <li><a href="about.html">ABOUT US</a></li> 
-                        <!-- <li><a href="h_menu.html">MENU</a></li>
-                        <li><a href="reservation.html">RESERVATION</a></li> 
-                         <li><a href="blog.html">BLOG</a></li> 
-                        <li><a href="contact.html">CONTACT US</a></li> -->
-                        </ul>
-                  </nav>
-               </div>
-            </div>
-         </div>
-      </header>
-      <!-- header end -->
-      <!-- slider -->
-      <div class="slider">
-         <div id="slider_main" class="carousel slide" data-ride="carousel">
-            <!-- The slideshow -->
-            <div class="carousel-inner">
-               <div class="carousel-item active">
-                  <img src="img/slider1.jpg?v=20261122" alt="slider1" />
-               </div>
-               <div class="carousel-item">
-                  <img src="img/slider2.jpg?v=20261122" alt="slider1" />
-               </div>
-               <div class="carousel-item">
-                  <img src="img/slider3.jpg?v=20261122" alt="slider1" />
-               </div>
-            </div>
-            <!-- Left and right controls -->
-            <a class="carousel-control-prev" href="#slider_main" data-slide="prev">
-            <span class="carousel-control-prev-icon"></span>
-            </a>
-            <a class="carousel-control-next" href="#slider_main" data-slide="next">
-            <span class="carousel-control-next-icon"></span>
-            </a>
-         </div>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="EARTHWISE brings fresh, locally grown raw potatoes closer to Filipino communities while supporting local farmers.">
+  <meta name="keywords" content="EARTHWISE, raw potatoes, fresh potatoes, Filipino farmers, local agriculture">
+  <meta name="author" content="EARTHWISE">
+  <meta name="theme-color" content="#244b35">
+  <title>EARTHWISE | Fresh From Our Farmers</title>
+  <link rel="icon" href="images/fevicon.jpg" type="image/gif">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <style>
+    :root{--earth-green:#244b35;--earth-deep:#173624;--earth-lime:#a8bd78;--earth-cream:#f7f5ed;--earth-brown:#8b6747;--earth-text:#26342b}
+    html{scroll-behavior:smooth} body{font-family:Arial,Helvetica,sans-serif;color:var(--earth-text);background:#fff;line-height:1.7} a{color:var(--earth-green)} a:hover{color:var(--earth-brown);text-decoration:none}
+    .site-header{position:relative;background:#fff;z-index:100;border-bottom:1px solid #edf0e9;box-shadow:0 3px 16px rgba(23,54,36,.05)}
+    .site-header .container{width:100%;max-width:1320px;display:flex;align-items:center;justify-content:space-between;min-height:88px;padding-left:24px;padding-right:24px;gap:28px}
+    .logo{flex:0 0 auto}.logo img{display:block;max-width:175px;height:auto}
+    .site-header nav{margin-left:auto;min-width:0}
+    .nav-links{display:flex;align-items:center;justify-content:flex-end;gap:clamp(16px,2.4vw,34px);margin:0;padding:0;list-style:none}
+    .nav-links li{margin:0}.nav-links a{font-size:12px;font-weight:800;letter-spacing:.8px;color:var(--earth-deep);white-space:nowrap}.nav-links a:hover{color:#78934f}
+    .nav-order,.btn-earth{display:inline-block;background:var(--earth-green);color:#fff!important;padding:13px 23px;border-radius:4px;font-weight:700;letter-spacing:.4px;border:1px solid var(--earth-green);transition:transform .2s ease,background .2s ease,box-shadow .2s ease}
+    .nav-order:hover,.btn-earth:hover{background:var(--earth-deep);color:#fff;transform:translateY(-2px);box-shadow:0 7px 18px rgba(0,0,0,.13)}
+    .menu-toggle{display:none;background:transparent;border:1px solid #dce5d9;color:var(--earth-deep);border-radius:4px;padding:8px 11px;font-size:21px;line-height:1;cursor:pointer}
+    .hero{position:relative;isolation:isolate;min-height:640px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(12,34,22,.72) 0%,rgba(12,34,22,.48) 48%,rgba(12,34,22,.16) 100%),url('img/slider1.jpg') center/cover no-repeat;color:#fff}
+    .hero-content{max-width:690px;padding:100px 0}
+    .eyebrow{display:inline-block;color:#e4edcf;font-weight:800;text-transform:uppercase;letter-spacing:2.3px;font-size:12px;margin-bottom:18px}
+    .hero h1{font-family:Georgia,serif!important;font-size:clamp(42px,5.5vw,68px);line-height:1.08;font-weight:700;margin:0 0 22px;color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 3px 16px rgba(0,0,0,.38);max-width:680px}
+    .hero p{font-size:18px;line-height:1.55;max-width:570px;color:#fff!important;text-shadow:0 2px 9px rgba(0,0,0,.45);margin-bottom:30px}
+    .hero .btn-earth{background:#b5ca83;border-color:#b5ca83;color:#173624!important;padding:15px 25px}.hero .btn-earth:hover{background:#c9d9a3;border-color:#c9d9a3}
+    .hero-note{display:block;margin-top:17px;font-size:11px;font-weight:700;color:#fff;letter-spacing:1px;text-shadow:0 2px 8px rgba(0,0,0,.45)}
+    .section-pad{padding:88px 0}.section-kicker{color:#82965c;text-transform:uppercase;font-weight:700;letter-spacing:2px;font-size:12px}.section-title{font-family:Georgia,serif;color:var(--earth-deep);font-size:clamp(32px,4vw,45px);font-weight:700;line-height:1.2;margin:10px 0 20px}.section-copy{font-size:16px;color:#68736a}.story-img{width:100%;height:410px;object-fit:cover;border-radius:4px}.story-panel{padding:20px 25px 20px 0}.mission-strip{background:var(--earth-green);color:#fff;padding:58px 0}.mission-strip h2{font-family:Georgia,serif;font-size:clamp(28px,4vw,40px);color:#fff;margin:0 0 12px}.mission-strip p{color:#e2eadf;margin:0;max-width:780px}
+    .product-section{background:var(--earth-cream)}.product-card{background:#fff;box-shadow:0 12px 35px rgba(30,55,37,.08);border-radius:5px;overflow:hidden;max-width:940px;margin:30px auto 0}.product-card img{width:100%;height:390px;object-fit:cover}.product-info{padding:35px}.product-info h3{font-family:Georgia,serif;color:var(--earth-deep);font-size:30px;font-weight:700}.product-tag{display:inline-block;background:#edf2e5;color:var(--earth-green);font-size:11px;font-weight:700;letter-spacing:1px;padding:7px 11px;border-radius:2px;margin-bottom:12px}.product-info p{color:#68736a}.product-points{padding:0;list-style:none;margin:22px 0}.product-points li{margin:9px 0;color:#425348}.product-points i{color:#82965c;margin-right:9px}
+    .values{background:#fff}.value-card{height:100%;padding:28px 24px;border:1px solid #e9eee5;border-radius:4px}.value-card i{font-size:29px;color:#82965c;margin-bottom:18px}.value-card h3{font-size:18px;color:var(--earth-deep);font-weight:700}.value-card p{font-size:14px;color:#68736a;margin:0}.farmer-section{background:linear-gradient(90deg,rgba(19,49,31,.88),rgba(19,49,31,.65)),url('img/fixed-img.jpg') center/cover no-repeat;color:#fff}.farmer-section .section-title{color:#fff}.farmer-section .section-copy{color:#e6ece2;max-width:760px}.farmer-section .section-kicker{color:#c7d9a8}.order-section{background:var(--earth-cream);text-align:center}.order-section .section-copy{max-width:650px;margin:0 auto 26px}.order-note{font-size:12px;color:#7a847b;margin-top:14px}.site-footer{background:#173624;color:#dce5d9;padding:55px 0 20px}.site-footer h3{font-family:Georgia,serif;color:#fff;font-size:22px;margin-bottom:16px}.site-footer p,.site-footer li{font-size:14px;color:#c4d0c2}.site-footer ul{list-style:none;padding:0;margin:0}.site-footer li{margin:7px 0}.site-footer a{color:#dce5d9}.site-footer a:hover{color:#c5d99d}.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:32px;padding-top:18px;font-size:12px;color:#aebdab}.mobile-order{display:none}
+    @media(max-width:991px){.site-header .container{gap:18px}.nav-links{gap:15px}.nav-links a{font-size:11px}.logo img{max-width:155px}}
+    @media(max-width:767px){
+      .site-header .container{min-height:74px;padding-left:18px;padding-right:18px;position:relative}
+      .logo img{max-width:150px}.site-header nav{margin-left:auto}
+      .menu-toggle{display:inline-flex;align-items:center;justify-content:center}
+      .nav-links{display:none;position:absolute;top:74px;left:0;right:0;padding:18px 22px 22px;background:#fff;border-top:1px solid #edf0e9;border-bottom:1px solid #e5eadf;box-shadow:0 12px 22px rgba(0,0,0,.09);flex-direction:column;align-items:stretch;gap:0}
+      .nav-links.is-open{display:flex}.nav-links li{display:block!important;border-bottom:1px solid #f0f2ed}.nav-links li:last-child{border:0;padding-top:12px}
+      .nav-links a{display:block;padding:12px 4px;font-size:13px}.nav-links .nav-order{text-align:center;padding:13px 18px}
+      .hero{min-height:570px;background-position:62% center;background-image:linear-gradient(90deg,rgba(12,34,22,.78) 0%,rgba(12,34,22,.56) 62%,rgba(12,34,22,.30) 100%),url('img/slider1.jpg')}
+      .hero-content{padding:76px 15px}.hero h1{font-size:clamp(39px,9vw,54px);line-height:1.1}.hero p{font-size:16px;max-width:520px}
+      .section-pad{padding:62px 0}.story-panel{padding:0 0 25px}.story-img{height:290px;border-radius:10px}.product-card img{height:280px}.product-info{padding:25px}.mission-strip{padding:42px 0}.value-card{margin-bottom:15px}
+      .mobile-order{display:block;position:fixed;bottom:12px;left:12px;right:12px;z-index:99;text-align:center;box-shadow:0 5px 18px rgba(0,0,0,.2)}.site-footer{padding-bottom:85px}
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="logo"><a href="index.html" aria-label="EARTHWISE home"><img src="img/logo_.png" alt="EARTHWISE"></a></div>
+      <nav aria-label="Main navigation">
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation"><i class="fa fa-bars" aria-hidden="true"></i></button>
+        <ul class="nav-links" id="primary-navigation">
+          <li><a href="#home">HOME</a></li>
+          <li><a href="#story">OUR STORY</a></li>
+          <li><a href="#product">OUR PRODUCT</a></li>
+          <li><a href="#farmers">OUR MISSION</a></li>
+          <li><a class="nav-order" href="#order">ORDER NOW</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow">Locally grown. Thoughtfully sourced.</span>
+          <h1>Fresh From Our Farmers. Straight to Your Table.</h1>
+          <p>Discover fresh, locally sourced raw potatoes while helping Filipino farmers bring the fruits of their hard work to more homes and communities.</p>
+          <a class="btn-earth" href="#order">ORDER FRESH POTATOES <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+          <span class="hero-note">GOOD FOOD BEGINS WITH THE PEOPLE WHO GROW IT.</span>
+        </div>
       </div>
-      <!-- slider end -->
-      <!--- welcome -->
-      <section class="welcome-industro">
-         <div class="container">
-            <div class="row">
-               <div class="col-md-6 col-sm-6 col-lg-6">
-                  <div class="our-story">
-                     <h4>Discover</h4>
-                     <h2>our story</h2>
-                     <span><img src="img/heading-dark.png?v=20261122"></span>
-                     <p>At EARTHWISE, we believe good food starts with good farming. From farm-grown sweet potatoes to freshly baked cookies and delicious breads, we bring fresh, wholesome, and affordable products from farm to table. Our goal is to support local agriculture while making nutritious and enjoyable food accessible to everyone. Every product reflects our commitment to quality, sustainability, and the value of locally grown ingredients.</p>
-                     <a href="about.html">view full story</a>
-                  </div>
-               </div>
-               <div class="col-md-6 col-sm-6 col-lg-6">
-                  <div class="hend-colnge">
-                     <img src="img/our-story.jpg?v=20261122">
-                  </div>
-               </div>
+    </section>
+
+    <section class="section-pad" id="story">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <div class="story-panel">
+              <span class="section-kicker">The story behind EARTHWISE</span>
+              <h2 class="section-title">Rooted in the Land. Driven by Purpose.</h2>
+              <p class="section-copy">At EARTHWISE, we believe that supporting local agriculture starts by valuing the people behind every harvest. We focus on bringing raw potatoes from local farmers closer to customers, creating a more direct connection between the people who grow our food and the people who enjoy it.</p>
+              <p class="section-copy">Our goal is simple: offer fresh agricultural produce while helping Filipino farmers gain more opportunities and recognition for their hard work.</p>
+              <a class="btn-earth" href="#farmers">DISCOVER OUR MISSION</a>
             </div>
-         </div>
-      </section>
-      <!--- End welcome -->
-      <!--- Hotel menu -->
-      <section class="special-menu">
-         <div class="container">
-            <div class="row">
-               <div class="col-md-8">
-                  <div class="Crepes-box">
-                     <h2>Special Menu</h2>
-                     <ul>
-                        <li>Fresh Sweet Potatoes<span>₱20.00</span></li>
-                        <li>Sweet Potato Bread<span>₱35.00</span></li>
-                        <li>Sweet Potato Cookies<span>₱35.00</span></li>
-                     </ul>
-                     <a href="h_menu.html">See All Menu</a>
-                  </div>
-               </div>
+          </div>
+          <div class="col-md-6"><img class="story-img" src="img/our-story.jpg" alt="Freshly harvested potatoes and local farm produce"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mission-strip">
+      <div class="container">
+        <span class="eyebrow">More than just produce</span>
+        <h2>Behind every harvest is a Filipino farmer.</h2>
+        <p>When we choose locally grown produce, we help create opportunities for farming communities and recognize the hard work that brings food to our tables.</p>
+      </div>
+    </section>
+
+    <section class="section-pad product-section" id="product">
+      <div class="container">
+        <div class="text-center">
+          <span class="section-kicker">One product. A purpose we stand by.</span>
+          <h2 class="section-title">Fresh Raw Potatoes</h2>
+          <p class="section-copy">Simple, versatile and sourced with care. Explore our fresh raw potato produce.</p>
+        </div>
+        <div class="product-card">
+          <div class="row no-gutters align-items-center">
+            <div class="col-md-6"><img src="img/272x180x1.jpg" alt="Fresh raw potatoes"></div>
+            <div class="col-md-6">
+              <div class="product-info">
+                <span class="product-tag">EARTHWISE FEATURED PRODUCT</span>
+                <h3>Raw Potatoes</h3>
+                <p>Fresh potatoes sourced from local agricultural producers. A versatile kitchen staple, ready for your favorite home-cooked meals.</p>
+                <ul class="product-points">
+                  <li><i class="fa fa-check-circle"></i> Raw, unprocessed potatoes</li>
+                  <li><i class="fa fa-check-circle"></i> Supporting local Filipino farmers</li>
+                  <li><i class="fa fa-check-circle"></i> Suitable for everyday cooking</li>
+                </ul>
+                <a class="btn-earth" href="#order">ASK ABOUT AVAILABILITY</a>
+              </div>
             </div>
-         </div>
-      </section>
-      <!--- Hotel menu end -->
-      <!-- section -->
-      <section class="catchof">
-         <div class="container">
-            <div class="row">
-               <div class="col-md-12">
-                  <div class="day-off">
-                     <h2>Catch Of The Day</h2>
-                     <span><img src="img/heading-dark.png?v=20261122"></span>   
-                  </div>
-               </div>
-               <div class="col-md-3 col-sm-6 col-lg-3">
-                  <div class="best-gest">
-                     <div class="dolor-text">
-                        <img src="img/272x180x1.jpg?v=20261122">
-                     </div>
-                     <div class="drem-hotel">
-                        <h5>Choco Chip Cookies</h5>
-                        <p>Soft, golden cookies made with sweet potatoes and loaded with delicious chocolate chips. A classic treat for every sweet tooth.</p>
-                        <a href="#">Order Now <span><img src="img/12x12x1.png?v=20261122"></span></a>
-                     </div>
-                  </div>
-               </div>
-               <div class="col-md-3 col-sm-6 col-lg-3">
-                  <div class="best-gest">
-                     <div class="dolor-text">
-                        <img src="img/272x180x2.jpg?v=20261122">
-                     </div>
-                     <div class="drem-hotel">
-                        <h5>Morning Cookie</h5>
-                        <p>Start your day with a delightful sweet potato cookie, baked golden with a satisfying texture and a touch of sweetness.</p>
-                        <a href="#">order now <span><img src="img/12x12x1.png?v=20261122"></span></a>
-                     </div>
-                  </div>
-               </div>
-               <div class="col-md-3 col-sm-6 col-lg-3">
-                  <div class="best-gest">
-                     <div class="dolor-text">
-                        <img src="img/272x180x3.jpg?v=20261122">
-                     </div>
-                     <div class="drem-hotel">
-                        <h5>Matcha Cookies</h5>
-                        <p>Enjoy the earthy flavor of matcha combined with the natural goodness of sweet potatoes in every bite.</p>
-                        <a href="#">order now <span><img src="img/12x12x1.png?v=20261122"></span></a>
-                     </div>
-                  </div>
-               </div>
-               <div class="col-md-3 col-sm-6 col-lg-3">
-                  <div class="best-gest">
-                     <div class="dolor-text">
-                        <img src="img/272x180x4.jpg?v=20261122">
-                     </div>
-                     <div class="drem-hotel">
-                        <h5>Chocolate Decadence</h5>
-                        <p>Rich, chocolatey, and irresistibly delicious. A decadent sweet potato cookie made for chocolate lovers.</p>
-                        <a href="#">order now <span><img src="img/12x12x1.png?v=20261122"></span></a>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </div>
-      </section>
-      <!-- end section -->
-      <!-- section -->
-      <section class="make-test" style="background-image: url(img/fixed-img.jpg?v=20261122); width: 100%;float: left;background-size: auto;background-attachment: fixed;">
-         <div class="container">
-            <div class="row">
-               <div class="col-md-12">
-                  <div class="make-text">
-                     <h2>Make taste different</h2>
-                     <p>Experience the goodness of locally grown sweet potatoes, transformed into delicious cookies and freshly baked breads. At EARTHWISE, we combine quality ingredients, farm-fresh goodness, and affordable prices to bring something special to every bite. From our farm to your table, discover food that's wholesome, delicious, and made with purpose.</p>
-                     <a class="view" href="#">view more</a>
-                  </div>
-               </div>
-            </div>
-         </div>
-      </section>
-      <!-- end section -->
+          </div>
+        </div>
+      </div>
+    </section>
 
+    <section class="section-pad values">
+      <div class="container">
+        <div class="text-center mb-5">
+          <span class="section-kicker">Why EARTHWISE</span>
+          <h2 class="section-title">Good Produce. Meaningful Impact.</h2>
+        </div>
+        <div class="row">
+          <div class="col-md-4"><div class="value-card"><i class="fa fa-leaf" aria-hidden="true"></i><h3>Locally Sourced</h3><p>We prioritize local agricultural produce and the people who work hard to grow it.</p></div></div>
+          <div class="col-md-4"><div class="value-card"><i class="fa fa-handshake-o" aria-hidden="true"></i><h3>Farmer Support</h3><p>Our purpose is to help connect farmers with customers and create more opportunities for local communities.</p></div></div>
+          <div class="col-md-4"><div class="value-card"><i class="fa fa-heart" aria-hidden="true"></i><h3>Food With Purpose</h3><p>Every purchase is an opportunity to appreciate local harvests and the people behind them.</p></div></div>
+        </div>
+      </div>
+    </section>
 
-      <!-- blog section 
-      <section class="leftst-blog">
-         <div class="container">
-            <div class="row">
-               <div class="col-md-12">
-                  <div class="bloger-change">
-                     <h2>From the Blog</h2>
-                     <span class="icon"><img src="img/heading-dark.png?v=20261122"></span>   
-                  </div>
-               </div>
-               <div class="col-md-4 col-sm-6 col-lg-4">
-                  <div class="hotel-blog">
-                     <figure class="snip1409"><img src="img/news-img1.jpg?v=20261122">
-                        <i class="fa fa-home" aria-hidden="true"></i>
-                        <a href="#"></a>
-                     </figure>
-                     <div class="Spicy-Food">
-                        <h4>Hot Cake</h4>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit eros...</p>
-                        <a class="apr" href="#"><span> <i class="fa fa-clock-o" aria-hidden="true"></i>Apr 22, 2016</span></a>
-                        <a  class="Comments" href="#"><i class="fa fa-commenting-o" aria-hidden="true"></i><span>  Comments</span></a>
-                     </div>
-                  </div>
-               </div>
-               <div class="col-md-4 col-sm-6 col-lg-4">
-                  <div class="hotel-blog">
-                     <figure class="snip1409"><img src="img/news-img2.jpg?v=20261122">
-                        <i class="fa fa-home" aria-hidden="true"></i>
-                        <a href="#"></a>
-                     </figure>
-                     <div class="Spicy-Food">
-                        <h4>Fresh Salad</h4>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit eros...</p>
-                        <a class="apr" href="#"><i class="fa fa-clock-o" aria-hidden="true"></i><span> Apr 22, 2016</span></a>
-                        <a  class="Comments" href="#"><i class="fa fa-commenting-o" aria-hidden="true"></i><span>  Comments</span></a>
-                     </div>
-                  </div>
-               </div>
-               <div class="col-md-4 col-sm-6 col-lg-4">
-                  <div class="hotel-blog">
-                     <figure class="snip1409"><img src="img/news-img3.jpg?v=20261122">
-                        <i class="fa fa-home" aria-hidden="true"></i>
-                        <a href="#"></a>
-                     </figure>
-                     <div class="Spicy-Food">
-                        <h4>Spicy Food</h4>
-                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit eros...</p>
-                        <a class="apr" href="#"><i class="fa fa-clock-o" aria-hidden="true"></i><span> Apr 22, 2016</span></a>
-                        <a  class="Comments" href="#"> <i class="fa fa-commenting-o" aria-hidden="true"></i><span>  Comments</span></a>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </div>
-      </section>
-       blog section end -->
+    <section class="section-pad farmer-section" id="farmers">
+      <div class="container">
+        <span class="section-kicker">Our commitment</span>
+        <h2 class="section-title">A Better Connection Between Farmers and Families.</h2>
+        <p class="section-copy">Farmers are at the heart of our food system, yet their hard work can often go unnoticed. EARTHWISE aims to help bridge the gap between local growers and consumers by making locally grown potatoes easier to access. Together, we can give local harvests the appreciation they deserve.</p>
+        <a class="btn-earth" href="#order">BE PART OF THE CHANGE</a>
+      </div>
+    </section>
 
+    <section class="section-pad order-section" id="order">
+      <div class="container">
+        <span class="section-kicker">Your next order starts here</span>
+        <h2 class="section-title">Bring Home Fresh Potatoes.</h2>
+        <p class="section-copy">Interested in our raw potatoes? Send us a message to ask about current availability, pricing, order quantities and delivery or pickup arrangements.</p>
+        <!-- Replace YOUR_PAGE_USERNAME with your Facebook Page username before publishing. -->
+        <a class="btn-earth" href="https://m.me/YOUR_PAGE_USERNAME" target="_blank" rel="noopener"><i class="fa fa-facebook-messenger" aria-hidden="true"></i> MESSAGE US TO ORDER</a>
+        <p class="order-note">Ordering and inquiries are handled through Facebook Messenger.</p>
+      </div>
+    </section>
+  </main>
 
-
-      <!-- our team -->
-      <section class="best-ourchef">
-         <div class="container">
-            <div class="row">
-               <div class="col-md-12">
-                  <div class="ullamco-besr">
-                     <h2>Our Best Chef</h2>
-                     <span class="icon"><img src="img/heading-dark.png?v=20261122"></span>
-                  </div>
-               </div>
-               <div class="col-md-4 col-sm-6 col-lg-4">
-                  <div class="surti">
-                     <div class="box">
-                        <div class="imgBx">
-                           <img src="img/t1.png?v=20261122" alt="">
-                        </div>
-                        <ul class="social-icon">
-                           <li><a href="#"><i class="fa fa-facebook"></i></a></li>
-                           <li><a href="#"><i class="fa fa-twitter"></i></a></li>
-                           <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
-                           <li><a href="#"><i class="fa fa-instagram"></i></a></li>
-                        </ul>
-                        <div class="details">
-                           <h2>Ajay S.<br><span>(Senior Chef)</span></h2>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-               <div class="col-md-4 col-sm-6 col-lg-4">
-                  <div class="surti">
-                     <div class="box">
-                        <div class="imgBx">
-                           <img src="img/t2.png?v=20261122" alt="">
-                        </div>
-                        <ul class="social-icon">
-                           <li><a href="#"><i class="fa fa-facebook"></i></a></li>
-                           <li><a href="#"><i class="fa fa-twitter"></i></a></li>
-                           <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
-                           <li><a href="#"><i class="fa fa-instagram"></i></a></li>
-                        </ul>
-                        <div class="details">
-                           <h2>Shruti J.<br><span>(Senior Chef)</span></h2>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-               <div class="col-md-4 col-sm-6 col-lg-4">
-                  <div class="surti">
-                     <div class="box">
-                        <div class="imgBx">
-                           <img src="img/t3.png?v=20261122" alt="">
-                        </div>
-                        <ul class="social-icon">
-                           <li><a href="#"><i class="fa fa-facebook"></i></a></li>
-                           <li><a href="#"><i class="fa fa-twitter"></i></a></li>
-                           <li><a href="#"><i class="fa fa-linkedin"></i></a></li>
-                           <li><a href="#"><i class="fa fa-instagram"></i></a></li>
-                        </ul>
-                        <div class="details">
-                           <h2>Ajay S.<br><span>(Senior Chef)</span></h2>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </div>
-      </section>
-      <!-- our team end -->
-
-
- 
-      <section class="recnet">
-         <div class="container">
-            <div class="row">
-               <div class="col-md-12">
-                  <div class="just-news">
-                     <h2>Recent Events</h2>
-                     <span class="icon"><img src="img/heading-dark.png?v=20261122"></span>   
-                  </div>
-               </div>
-               <div class="col-md-6 col-sm-6 col-lg-6">
-                  <div class="jusne-clender">
-                     <img src="img/ev1.jpg?v=20261122">
-                  </div>
-               </div>
-               <div class="col-md-6 col-sm-6 col-lg-6">
-                  <div class="master-chef">
-                     <ul>
-                        <li><i class="fa fa-calendar"></i> Oct 2026</li>
-                        <li><i class="fa fa-clock-o"></i> 12:00pm To 06:00pm</li>
-                     </ul>
-                     <h2>EARTHWISE at the ENTREPRENEURSHIP FAIR!</h2>
-                     <p>We had the opportunity to introduce EARTHWISE to students during the Entrepreneurship Fair, showcasing our sweet potato cookies and breads made with locally grown ingredients.
-What made the experience even more meaningful was seeing students appreciate our idea of supporting local farmers directly.</p>
-                    <!-- <a class="view" href="#">BOOK NOW</a> -->
-                  </div>
-               </div>
-
-
-            </div>
-
-         </div>
-      </section>
-
-
-
-      <!-- partners
-      <section class="lone-team">
-         <div class="container">
-            <div class="row">
-               <div class="col-md-12">
-                  <div class="ecco-fot">
-                     <h2>Our Patner’s</h2>
-                     <span class="icon"><img src="img/heading-dark.png?v=20261122"></span>
-                  </div>
-               </div>
-               <div class="owl-carousel owl-theme">
-                  <div class="item">
-                     <div class="news-log">
-                        <img src="img/p1 (1).jpg?v=20261122">
-                     </div>
-                  </div>
-                  <div class="item">
-                     <div class="news-log">
-                        <img src="img/p3.jpg?v=20261122">
-                     </div>
-                  </div>
-                  <div class="item">
-                     <div class="news-log">
-                        <img src="img/p4.jpg?v=20261122">
-                     </div>
-                  </div>
-                  <div class="item">
-                     <div class="news-log">
-                        <img src="img/p1 (1).jpg?v=20261122">
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </div>
-      </section>
- partners end -->
-   
-<!-- footer -->
-<footer>
-   <div class="container">
+  <footer class="site-footer">
+    <div class="container">
       <div class="row">
-
-         <!-- About Us -->
-         <div class="col-md-4 col-sm-6 col-lg-4">
-            <div class="footer-about">
-               <h2>About Us</h2>
-               <p>
-                  EARTHWISE is a local agricultural and food business
-                  based in Consolacion, Cebu. We grow sweet potatoes
-                  and turn them into delicious, affordable cookies
-                  and freshly baked bread.
-               </p>
-               <ul>
-                  <li><a href="#"><i class="fa fa-facebook"></i></a></li>
-                  <li><a href="#"><i class="fa fa-instagram"></i></a></li>
-                  <li><a href="#"><i class="fa fa-youtube-play"></i></a></li>
-                  <li><a href="#"><i class="fa fa-tiktok"></i></a></li>
-               </ul>
-               <a class="view" href="about.html">View More</a>
-            </div>
-         </div>
-
-         <!-- Business Hours -->
-         <div class="col-md-4 col-sm-6 col-lg-4">
-            <div class="footer-about">
-               <h2>Business Hours</h2>
-               <ul class="Opening-hours">
-                  <li><a href="#">Monday - Friday</a><span>8AM - 6PM</span></li>
-                  <li><a href="#">Saturday</a><span>8AM - 5PM</span></li>
-                  <li><a href="#">Sunday</a><span>Closed</span></li>
-
-                  <h4>Orders & Wholesale Inquiries</h4>
-                  <li><a href="#">Monday - Friday</a><span>9AM - 5PM</span></li>
-                  <li><a href="#">Saturday</a><span>9AM - 3PM</span></li>
-               </ul>
-            </div>
-         </div>
-
-         <!-- Contact Us -->
-         <div class="col-md-4 col-sm-6 col-lg-4">
-            <div class="footer-about">
-               <h2>Contact Us</h2>
-
-               <a class="brght" href="#">
-                  <i class="fa fa-map-marker" aria-hidden="true"></i>
-                  <p class="ind">Consolacion, Cebu, Philippines</p>
-               </a>
-
-               <a class="brght" href="tel:+639123456789">
-                  <i class="fa fa-phone" aria-hidden="true"></i>
-                  <p class="ind">+63 912 345 6789</p>
-               </a>
-
-               <a class="brght" href="mailto:hello@earthwise.com">
-                  <i class="fa fa-envelope-open" aria-hidden="true"></i>
-                  <p class="ind">hello@earthwise.com</p>
-               </a>
-            </div>
-         </div>
-
-         <!-- Copyright -->
-         <div class="col-md-12">
-            <hr>
-            <p class="right">
-               Copyright © 2026 EARTHWISE. All Rights Reserved.
-            </p>
-         </div>
-
+        <div class="col-md-5 mb-4">
+          <h3>EARTHWISE</h3>
+          <p>Fresh raw potatoes, locally sourced with a purpose. We aim to support Filipino farmers and bring local agricultural produce closer to every table.</p>
+        </div>
+        <div class="col-md-3 mb-4">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#product">Our Product</a></li>
+            <li><a href="#farmers">Our Mission</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 mb-4">
+          <h3>Get in Touch</h3>
+          <p>Have questions or want to place an order? Connect with us through Facebook Messenger.</p>
+          <a href="https://m.me/YOUR_PAGE_USERNAME" target="_blank" rel="noopener"><i class="fa fa-facebook-messenger"></i> Message EARTHWISE</a>
+        </div>
       </div>
-   </div>
-</footer>
-<!-- footer end -->
+      <div class="footer-bottom text-center">&copy; <span id="year">2026</span> EARTHWISE. Supporting local farmers, one harvest at a time.</div>
+    </div>
+  </footer>
 
-      <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-      <script src="js/jquery.min.js?v=20261122"></script>
-      <script src="js/jquery-3.2.1.slim.min.js?v=20261122"></script>
-      <script src="js/popper.min.js?v=20261122"></script>
-      <script src="js/bootstrap.min.js?v=20261122"></script>
-      <script src="js/slick.min.js?v=20261122"></script>
-      <script src="js/main.js?v=20261122"></script>
-      <script src="js/owl.carousel.min.js?v=20261122"></script>
-      <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-      <script type="text/javascript">/* Demo purposes only */
-         $(".hover").mouseleave(
-           function () {
-             $(this).removeClass("hover");
-           }
-         );
-      </script>
-      <script type="text/javascript">$('.owl-carousel').owlCarousel({
-         loop:true,
-         autoplay:true,
-          autoplayTimeout:2000,
-         margin:10,
-         nav:true,
-         responsive:{
-             0:{
-                 items:2
-             },
-             600:{
-                 items:4
-             },
-             1000:{
-                 items:6
-             }
-         }
-         })
-      </script>
-      <script>
-         AOS.init({duration:1000,
-         });
-      </script>
-   </body>
+  <a class="btn-earth mobile-order" href="#order">ORDER FRESH POTATOES</a>
+
+  <script src="js/jquery.min.js"></script>
+  <script src="js/popper.min.js"></script>
+  <script src="js/bootstrap.min.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    (function () {
+      var toggle = document.querySelector('.menu-toggle');
+      var menu = document.getElementById('primary-navigation');
+      if (!toggle || !menu) return;
+      toggle.addEventListener('click', function () {
+        var isOpen = menu.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', String(isOpen));
+        toggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+        var icon = toggle.querySelector('i');
+        if (icon) icon.className = isOpen ? 'fa fa-times' : 'fa fa-bars';
+      });
+      menu.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          menu.classList.remove('is-open');
+          toggle.setAttribute('aria-expanded', 'false');
+          toggle.setAttribute('aria-label', 'Open navigation menu');
+          var icon = toggle.querySelector('i');
+          if (icon) icon.className = 'fa fa-bars';
+        });
+      });
+    })();
+  </script>
+</body>
 </html>
